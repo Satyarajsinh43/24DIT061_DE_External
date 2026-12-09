@@ -1,0 +1,4 @@
+source_name,records_received,accepted_records,rejected_records,rejection_reason_categories
+users_api,10,10,0,{}
+posts_api,100,100,0,{}
+tips_csv,244,244,0,{}
